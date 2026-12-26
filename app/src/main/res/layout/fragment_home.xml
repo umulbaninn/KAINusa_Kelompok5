@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/bg_header" android:gravity="center_vertical"
+            android:orientation="horizontal" android:paddingHorizontal="20dp"
+            android:paddingTop="20dp" android:paddingBottom="56dp">
+
+            <LinearLayout
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical">
+                <TextView
+                    android:id="@+id/tvGreeting"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/white_80" android:textSize="15sp" />
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:id="@+id/tvName" android:text="Nama Pengguna" android:textColor="@color/white"
+                    android:ellipsize="end" android:maxLines="1"
+                    android:textSize="24sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/btnLanguageHome"
+                android:layout_width="wrap_content" android:layout_height="36dp"
+                android:layout_marginStart="8dp" android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_pill" android:backgroundTint="@color/white"
+                android:clickable="true" android:focusable="true"
+                android:gravity="center_vertical" android:orientation="horizontal"
+                android:paddingHorizontal="10dp">
+                <ImageView
+                    android:id="@+id/ivFlag"
+                    android:layout_width="24dp" android:layout_height="16dp"
+                    android:importantForAccessibility="no" android:src="@drawable/flag_id" />
+                <TextView
+                    android:id="@+id/tvLanguage"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp" android:text="ID"
+                    android:textColor="@color/navy" android:textSize="13sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <FrameLayout
+                android:id="@+id/notificationButton"
+                android:layout_width="40dp" android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true" android:focusable="true"
+                android:contentDescription="Notifikasi">
+
+                <ImageView
+                    android:id="@+id/btnNotifications"
+                    android:layout_width="26dp" android:layout_height="26dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_bell" app:tint="@color/white" />
+
+                <TextView
+                    android:id="@+id/tvNotificationBadge"
+                    android:layout_width="17dp" android:layout_height="17dp"
+                    android:layout_gravity="top|end"
+                    android:background="@drawable/bg_circle" android:backgroundTint="@color/red_fg"
+                    android:gravity="center" android:text="2"
+                    android:textColor="@color/white" android:textSize="9sp"
+                    android:textStyle="bold" />
+            </FrameLayout>
+            <TextView
+                android:layout_width="48dp" android:layout_height="48dp" android:layout_marginStart="16dp"
+                android:background="@drawable/bg_circle" android:backgroundTint="@color/orange"
+                android:gravity="center" android:id="@+id/avatarProfile" android:text="N" android:textColor="@color/navy"
+                android:textSize="20sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp" android:layout_marginTop="-36dp"
+            android:background="@drawable/bg_card" android:elevation="3dp"
+            android:orientation="vertical" android:padding="16dp">
+
+            <LinearLayout
+                android:id="@+id/cardRoute"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground" android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center_vertical" android:orientation="horizontal">
+                    <ImageView
+                        android:layout_width="24dp" android:layout_height="24dp"
+                        android:src="@drawable/ic_location" app:tint="@color/blue" />
+                    <LinearLayout
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp" android:orientation="vertical">
+                        <TextView style="@style/Muted"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dari" />
+                        <TextView
+                            android:id="@+id/tvFrom" style="@style/Heading"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent" android:layout_height="1dp"
+                    android:layout_marginVertical="8dp" android:layout_marginStart="36dp"
+                    android:background="@color/line" />
+
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center_vertical" android:orientation="horizontal">
+                    <ImageView
+                        android:layout_width="24dp" android:layout_height="24dp"
+                        android:src="@drawable/ic_location" app:tint="@color/blue" />
+                    <LinearLayout
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp" android:orientation="vertical">
+                        <TextView style="@style/Muted"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ke" />
+                        <TextView
+                            android:id="@+id/tvTo" style="@style/Heading"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnSearch" style="@style/Btn"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:text="Cari tiket" />
+        </LinearLayout>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:scrollbars="none">
+            <LinearLayout
+                android:id="@+id/catRow"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:paddingHorizontal="20dp" />
+        </HorizontalScrollView>
+
+        <TextView style="@style/Heading"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="20dp" android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp" android:text="Promo untukmu" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:scrollbars="none">
+            <LinearLayout
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:paddingHorizontal="20dp">
+
+                <ImageView
+                    android:id="@+id/promoNewUser"
+                    android:layout_width="280dp" android:layout_height="158dp"
+                    android:layout_marginEnd="14dp" android:scaleType="centerCrop"
+                    android:src="@drawable/promo_pengguna_baru"
+                    android:contentDescription="Promo pengguna baru"
+                    android:clickable="true" android:focusable="true"
+                    android:background="?attr/selectableItemBackground" />
+
+                <ImageView
+                    android:id="@+id/promoMudik"
+                    android:layout_width="280dp" android:layout_height="158dp"
+                    android:layout_marginEnd="14dp" android:scaleType="centerCrop"
+                    android:src="@drawable/promo_mudik"
+                    android:contentDescription="Promo mudik hemat"
+                    android:clickable="true" android:focusable="true"
+                    android:background="?attr/selectableItemBackground" />
+
+                <ImageView
+                    android:id="@+id/promoWeekend"
+                    android:layout_width="280dp" android:layout_height="158dp"
+                    android:layout_marginEnd="14dp" android:scaleType="centerCrop"
+                    android:src="@drawable/promo_weekend"
+                    android:contentDescription="Promo weekend getaway"
+                    android:clickable="true" android:focusable="true"
+                    android:background="?attr/selectableItemBackground" />
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <TextView style="@style/Heading"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="20dp" android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp" android:text="Tujuan populer" />
+
+        <LinearLayout
+            android:id="@+id/popularRow"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:paddingHorizontal="14dp"
+            android:paddingBottom="24dp" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blue">#1847BA</color>
+    <color name="navy">#0F2A6B</color>
+    <color name="orange">#FF8A1F</color>
+    <color name="bg">#EEF2FF</color>
+    <color name="muted">#5B6475</color>
+    <color name="line">#BCC8E6</color>
+    <color name="taken">#B4BCD0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_40">#66FFFFFF</color>
+    <color name="white_80">#CCFFFFFF</color>
+    <color name="green_bg">#DDF3E4</color>
+    <color name="green_fg">#1B5E37</color>
+    <color name="orange_bg">#FFE6CC</color>
+    <color name="orange_fg">#7A3E00</color>
+    <color name="red_bg">#FFE0DE</color>
+    <color name="red_fg">#9B1C1C</color>
+    <color name="gray_bg">#E5E7EB</color>
+    <color name="gray_fg">#374151</color>
+    <color name="blue_bg">#DDE6FF</color>
+    <color name="cat_blue">#C9D9F8</color>
+    <color name="cat_green">#CBEBD4</color>
+    <color name="cat_purple">#E3D6F6</color>
+    <color name="peach">#FFD9AE</color>
+    <color name="promo_green">#1E9E5A</color>
+</resources>

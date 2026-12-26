@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include android:id="@+id/header" layout="@layout/view_header" />
+
+    <ScrollView
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_horizontal" android:orientation="vertical" android:padding="20dp">
+
+            <HorizontalScrollView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:scrollbars="none">
+                <LinearLayout
+                    android:id="@+id/coachRow"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:orientation="horizontal" />
+            </HorizontalScrollView>
+
+            <LinearLayout
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:gravity="center_vertical" android:orientation="horizontal">
+                <View android:layout_width="18dp" android:layout_height="18dp"
+                    android:background="@drawable/bg_seat" />
+                <TextView style="@style/Muted"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp" android:layout_marginEnd="16dp" android:text="Tersedia" />
+                <View android:layout_width="18dp" android:layout_height="18dp"
+                    android:background="@drawable/bg_seat_taken" />
+                <TextView style="@style/Muted"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp" android:layout_marginEnd="16dp" android:text="Terisi" />
+                <View
+                    android:id="@+id/vSelected"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:background="@drawable/bg_seat" />
+                <TextView style="@style/Muted"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp" android:text="Dipilih" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:background="@drawable/bg_card"
+                android:elevation="3dp" android:gravity="center_horizontal"
+                android:orientation="vertical" android:padding="20dp">
+                <TextView style="@style/Muted"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="ARAH DEPAN KERETA" android:textStyle="bold" />
+                <LinearLayout
+                    android:id="@+id/seatContainer"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp" android:orientation="vertical" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <include android:id="@+id/bottom" layout="@layout/view_bottom_action" />
+</LinearLayout>

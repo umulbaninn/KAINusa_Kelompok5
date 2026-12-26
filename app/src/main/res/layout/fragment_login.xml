@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/bg_header" android:gravity="center_horizontal"
+            android:orientation="vertical" android:paddingTop="40dp" android:paddingBottom="60dp">
+
+            <ImageView
+                android:layout_width="72dp" android:layout_height="72dp"
+                android:background="@drawable/bg_box" android:padding="18dp"
+                android:src="@drawable/ic_train" app:tint="@color/blue" />
+            <TextView
+                android:id="@+id/logo"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:fontFamily="sans-serif-black" android:textSize="32sp" />
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" android:text="Selamat datang kembali"
+                android:textColor="@color/white_80" android:textSize="16sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp" android:layout_marginTop="-36dp"
+            android:background="@drawable/bg_card" android:elevation="3dp"
+            android:orientation="vertical" android:padding="20dp">
+
+            <TextView style="@style/Heading"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:id="@+id/tvAuthTitle" android:text="Masuk" android:textSize="26sp" />
+
+            <TextView
+                android:id="@+id/tvNameLabel"
+                style="@style/Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Nama lengkap"
+                android:visibility="gone" />
+            <EditText
+                android:id="@+id/etName" style="@style/Input"
+                android:layout_marginTop="6dp"
+                android:hint="Masukkan nama lengkap"
+                android:inputType="textPersonName|textCapWords"
+                android:maxLength="80"
+                android:visibility="gone" />
+
+            <TextView style="@style/Label"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:text="Email" />
+            <EditText
+                android:id="@+id/etEmail" style="@style/Input"
+                android:layout_marginTop="6dp" android:hint="nama@email.com"
+                android:importantForAutofill="no" android:inputType="textEmailAddress" />
+
+            <TextView
+                android:id="@+id/tvNikLabel"
+                style="@style/Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Nomor KTP (NIK)"
+                android:visibility="gone" />
+            <EditText
+                android:id="@+id/etNik"
+                style="@style/Input"
+                android:layout_marginTop="6dp"
+                android:hint="16 digit sesuai KTP"
+                android:importantForAutofill="no"
+                android:inputType="number"
+                android:maxLength="16"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvPhoneLabel"
+                style="@style/Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Nomor HP"
+                android:visibility="gone" />
+            <EditText
+                android:id="@+id/etPhone"
+                style="@style/Input"
+                android:layout_marginTop="6dp"
+                android:hint="08xxxxxxxxxx"
+                android:inputType="phone"
+                android:maxLength="16"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvBirthDateLabel"
+                style="@style/Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Tanggal lahir"
+                android:visibility="gone" />
+            <EditText
+                android:id="@+id/etBirthDate"
+                style="@style/Input"
+                android:layout_marginTop="6dp"
+                android:clickable="true"
+                android:focusable="false"
+                android:hint="Pilih tanggal lahir"
+                android:inputType="none"
+                android:visibility="gone" />
+
+            <TextView style="@style/Label"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:text="Kata sandi" />
+            <EditText
+                android:id="@+id/etPass" style="@style/Input"
+                android:layout_marginTop="6dp" android:hint="Minimal 6 karakter"
+                android:importantForAutofill="no" android:inputType="textPassword" />
+
+            <TextView
+                android:id="@+id/tvConfirmPassLabel"
+                style="@style/Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Konfirmasi kata sandi"
+                android:visibility="gone" />
+            <EditText
+                android:id="@+id/etConfirmPass" style="@style/Input"
+                android:layout_marginTop="6dp"
+                android:hint="Ulangi kata sandi"
+                android:importantForAutofill="no"
+                android:inputType="textPassword"
+                android:visibility="gone" />
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_gravity="end" android:layout_marginVertical="12dp"
+                android:id="@+id/btnForgot" android:text="Lupa kata sandi?" android:textColor="@color/blue" android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnLogin" style="@style/Btn"
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Masuk" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:gravity="center"
+            android:id="@+id/btnRegister" android:text="Belum punya akun? Daftar sekarang"
+            android:textColor="@color/muted" android:textSize="15sp" />
+    </LinearLayout>
+</ScrollView>

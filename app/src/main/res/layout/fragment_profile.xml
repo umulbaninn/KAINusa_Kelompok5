@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include android:id="@+id/header" layout="@layout/view_header" />
+
+    <ScrollView
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:fillViewport="true" android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:orientation="vertical"
+                android:paddingTop="8dp" android:paddingBottom="18dp">
+                <TextView
+                    android:id="@+id/avatar"
+                    android:layout_width="76dp" android:layout_height="76dp"
+                    android:background="@drawable/bg_circle" android:backgroundTint="@color/orange"
+                    android:gravity="center" android:textColor="@color/navy"
+                    android:textSize="30sp" android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/tvName" style="@style/Heading"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp" android:gravity="center" android:textSize="21sp" />
+                <TextView
+                    android:id="@+id/tvEmail" style="@style/Muted"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp" android:gravity="center" android:textSize="14sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_card" android:elevation="2dp"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView style="@style/Heading" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Informasi pribadi" android:textSize="17sp" />
+
+                <TextView style="@style/Label" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Nomor HP" />
+                <TextView android:id="@+id/tvPhone" style="@style/Muted"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp" android:textSize="15sp" />
+
+                <TextView style="@style/Label" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Nomor KTP (NIK)" />
+                <TextView android:id="@+id/tvNik" style="@style/Muted"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp" android:textSize="15sp" />
+
+                <TextView style="@style/Label" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Tanggal lahir" />
+                <TextView android:id="@+id/tvBirthDate" style="@style/Muted"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp" android:textSize="15sp" />
+
+                <Button android:id="@+id/btnEdit" style="@style/Btn"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp" android:text="Edit profil" />
+            </LinearLayout>
+
+            <TextView style="@style/Heading" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_marginTop="22dp"
+                android:text="Pengaturan akun" android:textSize="17sp" />
+
+            <Button android:id="@+id/btnOrders" style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:minHeight="52dp"
+                android:text="Riwayat pesanan" android:textAllCaps="false" />
+            <Button android:id="@+id/btnChangePassword" style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:minHeight="52dp"
+                android:text="Ganti kata sandi" android:textAllCaps="false" />
+            <Button android:id="@+id/btnPaymentMethods" style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:minHeight="52dp"
+                android:text="Metode pembayaran saya" android:textAllCaps="false" />
+            <TextView android:id="@+id/tvSavedMethods" style="@style/Muted"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginStart="12dp" android:layout_marginTop="2dp"
+                android:text="Belum ada metode tersimpan" android:textSize="12sp" />
+            <Button android:id="@+id/btnLanguage" style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:minHeight="52dp"
+                android:text="Bahasa: Indonesia" android:textAllCaps="false" />
+            <Button android:id="@+id/btnLogout" style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:minHeight="52dp"
+                android:text="Keluar dari akun" android:textAllCaps="false"
+                android:textColor="@color/red_fg" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
