@@ -61,4 +61,6 @@ Lokasi: `app/src/main/java/com/example/kainusa/`
 
 | Nama | NIM |
 |---|---|
-| (isi nama) | (isi NIM) |
+| (Umul Banin) | (1224023) |
+| (Zaky Permana Sidiq) | (1224015) |
+| (Diva Anastasya) | (1224026) |
